@@ -143,7 +143,7 @@ def sr_verdicts():
     return ok
 
 # Night frames where the gate's diff is pure denoising, verified visually side-by-side (no hallucination)
-SR_WHITELIST = {"vienybes--DPwiaShCOQk-05", "sauna--DQuLNoNiP_5-03", "vienybes--DZp-riKiAmK-01"}
+SR_WHITELIST = {"vienybes--DPwiaShCOQk-05", "sauna--DQuLNoNiP_5-03", "vienybes--DZp-riKiAmK-01", "vienybes--DZp-riKiAmK-02", "huracan--DYkKpfViJ5p-04"}
 
 def master_for(base, verdicts):
     srp = os.path.join(SR, base + ".png")
