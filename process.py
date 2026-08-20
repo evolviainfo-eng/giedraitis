@@ -9,7 +9,7 @@ OUT = "assets/img/w"
 os.makedirs(OUT, exist_ok=True)
 
 ROLES = {
-    "hero":  [3200, 2560, 1600, 900],
+    "hero":  [3840, 3200, 2560, 1600, 900],
     "herom": [1500, 1000, 750],
     "wide":  [2880, 2400, 1600, 900],
     "big":   [1960, 1200, 700],
@@ -143,7 +143,7 @@ def sr_verdicts():
     return ok
 
 # Night frames where the gate's diff is pure denoising, verified visually side-by-side (no hallucination)
-SR_WHITELIST = {"vienybes--DPwiaShCOQk-05", "sauna--DQuLNoNiP_5-03"}
+SR_WHITELIST = {"vienybes--DPwiaShCOQk-05", "sauna--DQuLNoNiP_5-03", "vienybes--DZp-riKiAmK-01"}
 
 def master_for(base, verdicts):
     srp = os.path.join(SR, base + ".png")

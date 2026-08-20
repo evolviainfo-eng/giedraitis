@@ -197,9 +197,9 @@ html:not(.js) .qw,html.rv-all .qw{opacity:1}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:56px;gap:24px}
 .shows-list{display:flex;flex-direction:column;gap:calc(var(--sec)*.55)}
 .show{display:block;padding-inline:var(--wrap-x);max-width:1680px;margin-inline:auto;width:100%}
-.show-in{width:100%}
+.show-in{width:100%;max-width:1240px;margin-inline:auto}
 .show-fig .imgw{overflow:clip;outline:1px solid rgba(241,237,230,.08);outline-offset:-1px}
-.show-fig .imgw img{width:100%;height:min(74vh,820px);object-fit:cover;transition:transform 1200ms var(--ease-move),filter 700ms var(--ease-ui)}
+.show-fig .imgw img{width:100%;height:min(64vh,680px);object-fit:cover;transition:transform 1200ms var(--ease-move),filter 700ms var(--ease-ui)}
 .show:hover .show-fig .imgw img{transform:scale(1.03);filter:brightness(1.06)}
 .show-cap{display:grid;grid-template-columns:48px 1fr auto;align-items:baseline;gap:24px;padding-top:18px}
 .show-idx{font-size:var(--fs-label);letter-spacing:.14em;color:rgba(241,237,230,.55);font-variant-numeric:tabular-nums}
